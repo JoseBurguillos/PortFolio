@@ -1,6 +1,6 @@
 # Portfolio de José Burguillos
 
-Portfolio profesional alineado con mi CV y orientado a oportunidades de **desarrollo web junior**, **soporte IT** y **automatización con IA**.
+Portfolio profesional alineado con mi CV y orientado a oportunidades de **desarrollo web junior**, **soporte IT** y **agentes de IA y automatización**.
 
 🌐 **Web:** [joseburguillos.vercel.app](https://joseburguillos.vercel.app)<br>
 👤 **GitHub:** [JoseBurguillos](https://github.com/JoseBurguillos)<br>
@@ -10,8 +10,8 @@ Portfolio profesional alineado con mi CV y orientado a oportunidades de **desarr
 
 - Presentación personal con roles rotativos, retrato y cifras clave.
 - Sobre mí, datos rápidos y selector entre perfil de desarrollo y de soporte IT.
-- Experiencia en Deuser / Indra Group y Recosur con línea temporal animada.
-- Proyectos: asistente inteligente para empresas de reformas (n8n + IA), ADOPT-ME y sistema de fichaje.
+- Experiencia en proyectos puntuales para pymes, Deuser / Indra Group y Recosur con línea temporal animada.
+- Proyectos: orquestador multiagente (LangGraph + FastAPI + Angular), asistente de campaña para jugueterías (en desarrollo), asistente para empresas de reformas (n8n + IA) y ADOPT-ME (TFG).
 - Competencias, formación, idiomas y contacto con descarga del CV en español e inglés.
 
 ## Diseño
