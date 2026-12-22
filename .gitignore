@@ -1,0 +1,9 @@
+# Notas y configuración de Claude (solo para trabajar en local)
+PROMPT_MEJORA_PORTFOLIO.md
+CLAUDE.md
+.claude/
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store

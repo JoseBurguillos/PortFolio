@@ -1,6 +1,6 @@
 # Portfolio de José Burguillos
 
-Portfolio profesional alineado con mi CV y orientado a oportunidades de **desarrollo web junior**, **soporte IT** y **agentes de IA y automatización**.
+Portfolio profesional alineado con mi CV y orientado a oportunidades como **desarrollador web y de soluciones con IA** (Angular · Node.js · Python · agentes, RAG y automatización). El soporte IT queda como perfil secundario.
 
 🌐 **Web:** [joseburguillos.vercel.app](https://joseburguillos.vercel.app)<br>
 👤 **GitHub:** [JoseBurguillos](https://github.com/JoseBurguillos)<br>
@@ -8,11 +8,11 @@ Portfolio profesional alineado con mi CV y orientado a oportunidades de **desarr
 
 ## Contenido
 
-- Presentación personal con roles rotativos, retrato y cifras clave.
+- Presentación personal con el rol del CV, retrato y cifras clave.
 - Sobre mí, datos rápidos y selector entre perfil de desarrollo y de soporte IT.
 - Experiencia en proyectos puntuales para pymes, Deuser / Indra Group y Recosur con línea temporal animada.
-- Proyectos: orquestador multiagente (LangGraph + FastAPI + Angular), asistente de campaña para jugueterías (en desarrollo), asistente para empresas de reformas (n8n + IA) y ADOPT-ME (TFG).
-- Competencias, formación, idiomas y contacto con descarga del CV en español e inglés.
+- Proyectos: orquestador multiagente (LangGraph + FastAPI + Angular), Reservar tatuador (citas por web y por WhatsApp con IA sobre la misma API FastAPI), asistente de campaña para jugueterías (en desarrollo), asistente para empresas de reformas (n8n + IA, en uso real con un cliente) y ADOPT-ME (TFG).
+- Competencias, formación, idiomas y contacto con descarga del CV.
 
 ## Diseño
 
@@ -36,4 +36,4 @@ Después, abre `http://localhost:8000`.
 
 ## Despliegue
 
-La rama `main` se publica en Vercel. Los CV descargables son `CV_Jose_Burguillos_General_ES.pdf` (español) y `CV_Jose_Burguillos_General_EN.pdf` (inglés). `CV_Jose_Burguillos_ES.pdf`, `CV_Jose_Burguillos_ATS.pdf`, `CV_Jose_Burguillos_EN.pdf` y `CV_Jose_Burguillos_English.pdf` se mantienen con el mismo contenido para no romper enlaces públicos antiguos.
+La rama `main` se publica en Vercel. El único CV descargable es `CV_Jose_Burguillos_General_limpio.pdf`; se descarga con el nombre `CV_Jose_Burguillos.pdf`.

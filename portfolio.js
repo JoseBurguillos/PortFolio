@@ -39,23 +39,6 @@ addEventListener('scroll', () => {
 }, { passive: true });
 onScroll();
 
-// Rotación de roles en el hero
-const roles = ['desarrollo web', 'agentes de IA', 'sistemas RAG', 'automatización', 'Angular y Node.js', 'soporte IT'];
-const rotatorWord = document.querySelector('.rotator-word');
-let roleIndex = 0;
-
-if (!reduceMotion) {
-  setInterval(() => {
-    rotatorWord.classList.add('is-out');
-    setTimeout(() => {
-      roleIndex = (roleIndex + 1) % roles.length;
-      rotatorWord.textContent = roles[roleIndex];
-      rotatorWord.classList.replace('is-out', 'is-in');
-      requestAnimationFrame(() => requestAnimationFrame(() => rotatorWord.classList.remove('is-in')));
-    }, 380);
-  }, 3200);
-}
-
 // Contadores
 function countUp(element) {
   const target = Number(element.dataset.to);
